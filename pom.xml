@@ -8,7 +8,13 @@
     <version>0.0.1-SNAPSHOT</version>
  
     <dependencies>
- 
+ 		
+ 		<dependency>
+        	<groupId>org.testng</groupId>
+        	<artifactId>testng</artifactId>
+        	<version>7.10.2</version> <scope>test</scope>
+   		</dependency>
+ 		
         <!-- Selenium Java (includes Chrome & Edge support internally) -->
         <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
